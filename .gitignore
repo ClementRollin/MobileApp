@@ -1,0 +1,37 @@
+# Monorepo
+.git-backups/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Backend (Laravel)
+apps/backend/vendor/
+apps/backend/node_modules/
+apps/backend/.env
+apps/backend/.phpunit.cache/
+apps/backend/storage/logs/*.log
+apps/backend/storage/framework/cache/*
+apps/backend/storage/framework/sessions/*
+apps/backend/storage/framework/views/*
+apps/backend/bootstrap/cache/*.php
+
+# Mobile (Expo / React Native)
+apps/mobile/node_modules/
+apps/mobile/.expo/
+apps/mobile/.expo-shared/
+apps/mobile/dist/
+apps/mobile/web-build/
+apps/mobile/android/
+apps/mobile/ios/
+apps/mobile/.env
+apps/mobile/.env.*
+
+# Runtime artifacts
+*.pid
+*.seed
+*.pid.lock
